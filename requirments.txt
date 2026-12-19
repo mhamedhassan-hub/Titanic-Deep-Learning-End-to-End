@@ -1,0 +1,22 @@
+# FastAPI app and request/form handling
+fastapi 
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+
+# Data handling and machine learning
+numpy
+pandas
+scikit-learn
+joblib
+
+# deep learning
+tensorflow
+
+# Plotting and visualization
+matplotlib
+seaborn
+
+# HTTP requests
+requests
